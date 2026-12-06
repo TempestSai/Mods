@@ -1,0 +1,15 @@
+{
+  "progressBarType": "Vanilla",
+  "logoStyle": "Aspect1to1",
+  "backgroundImage": true,
+  "logoBlend": true,
+  "splashBackgroundColor": "#0B0710",
+  "splashProgressBarColor": "#E8B84A",
+  "splashProgressFrameColor": "#9A6A1E",
+  "splashProgressBackgroundColor": "#1A0F26",
+  "progressBarBackground": false,
+  "customProgressBarMode": "Linear",
+  "spinningCircleSize": 2,
+  "spinningCircleSpeed": 4,
+  "spinningCircleTrail": 16
+}
