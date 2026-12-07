@@ -1,0 +1,533 @@
+{
+ "format": 1,
+ "name": "SAI REALM",
+ "version": "50a381e56b1896d3",
+ "minecraft": "1.20.1",
+ "loader": "forge",
+ "loader_version": "47.4.28",
+ "files": [
+  {
+   "path": "mods/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/fM515JnW/versions/YOYpWGZg/AmbientSounds_FORGE_v6.3.11_mc1.20.1.jar",
+   "size": 53432741,
+   "sha512": "fe83669162df1b24702f3f2356273db57bf7baca1ada2a5d269ec4354eb99ad768338f3c3ef33e791c5bed89b04ed46a1d23a08ce1b48e220f4fee2c3ccef856"
+  },
+  {
+   "path": "mods/ApothicAttributes-1.20.1-1.3.7.jar",
+   "url": "https://cdn.modrinth.com/data/DGaH8Rh0/versions/fwL9CWGd/ApothicAttributes-1.20.1-1.3.7.jar",
+   "size": 227511,
+   "sha512": "d0b7a9dac9e0d34cdec49afd9a3c9f5382dcfac69b18a7c7a600d4537cf2653368a00333389c8e7c9fdacf952e0e4f921464309e257a3dd992f1ba26f4ce6836"
+  },
+  {
+   "path": "mods/Aquaculture-1.20.1-2.5.7.jar",
+   "url": "https://cdn.modrinth.com/data/Vl1uNAuy/versions/wNiFoROs/Aquaculture-1.20.1-2.5.7.jar",
+   "size": 601839,
+   "sha512": "0ce772a8c8379ab5c38b6a6db05d57d5c1764c97d66102ea1ca57e98011dcc6294f38523f0b34ba9f571ff591c9c6e40c5f6ddcaea32b60dac6bd570093b4ed3"
+  },
+  {
+   "path": "mods/Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "url": "https://cdn.modrinth.com/data/ziOp6EO8/versions/OtJzHtsl/Corgilib-Forge-1.20.1-4.0.3.6.jar",
+   "size": 318788,
+   "sha512": "877085c2cab93fe23b09b3e52063fee0c2cfa83dfcd40c62c3c130b8a721e68b1b46bd7cda0b15b86e5d00aae7f0132c8438c9a3287846db2b2a1c489d20cf0b"
+  },
+  {
+   "path": "mods/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/HGkNDl47/CreativeCore_FORGE_v2.12.42_mc1.20.1.jar",
+   "size": 1144767,
+   "sha512": "92581a7ffb9cda8a2080c7da1bdf35cb650c3061082bf6cc43b952004e0a669dd8efd8cb3d6de3444b1466a19a4f8f8704923db33d75939010c77b58012ca6ac"
+  },
+  {
+   "path": "mods/DynamicTrees-1.20.1-1.4.11.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8227/3/DynamicTrees-1.20.1-1.4.11.jar",
+   "size": 3761924,
+   "sha512": "27bc06a0d94d02dd4399e89cd4780fd2492a82feb53ee127686554d58bd8fe730d9af1fce5033b11602889769c1f66f6990f6847f222605959f1902026104326"
+  },
+  {
+   "path": "mods/FDC v3.1-1.20.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5226/165/FDC%20v3.1-1.20.1.jar",
+   "size": 2274532,
+   "sha512": "d376f8f02be30f69345410358a813fa511366c0d07a526f6b459f23f8b05822bfc3656b692ee24bdc8ea28627531525a1f7f7634f7133f297aa0a0505e389c46"
+  },
+  {
+   "path": "mods/FarmersDelight-1.20.1-1.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/SiIpcZzM/FarmersDelight-1.20.1-1.3.4.jar",
+   "size": 3311051,
+   "sha512": "932ae0ab95fa0755bb5a79fbf1d1e31d0e86f3c0f5186796ed06973a3019a618ee8c66a4eae5b901909aed6232abb2bd3b1ff0e1905f74fc70644fada94a80b5"
+  },
+  {
+   "path": "mods/FarmersStructures-1.0.4-1.20.jar",
+   "url": "https://cdn.modrinth.com/data/iYGRt6QB/versions/z7GZWiak/FarmersStructures-1.0.4-1.20.jar",
+   "size": 425995,
+   "sha512": "cbfd88f81f4177933f81a63200c4b7f9a470967a6aeb3994af44de6869387c58775615b7f24fb0e54a6acdfc60302e6f59ac0e6e66f1a21d164673d6ef5950b5"
+  },
+  {
+   "path": "mods/Icarus-Forge-2.14.1.jar",
+   "url": "https://cdn.modrinth.com/data/Dw7M6XKW/versions/RXhgOzWN/Icarus-Forge-2.14.1.jar",
+   "size": 366489,
+   "sha512": "d4c13f8cd00c3d2fb2e1b3548a647d374e4c1f02a46828650f7e1b35c04c5804744c467ccaeed913a2424b07592017eaa5b71df150f9a42927793550b4e23ddc"
+  },
+  {
+   "path": "mods/Incendium_1.20.x_v5.3.5.jar",
+   "url": "https://cdn.modrinth.com/data/ZVzW5oNS/versions/uUqarp2H/Incendium_1.20.x_v5.3.5.jar",
+   "size": 4638945,
+   "sha512": "04944dcbf3aa7ee8ea8785549e00f74a417ca17aa5760593e39090733ab0a9e38ebce078e4f5af544030759a5459c371003601ff5a7feebbc09765f8c712bb25"
+  },
+  {
+   "path": "mods/Inspirations-1.20.1-1.5.1.13.jar",
+   "url": "https://cdn.modrinth.com/data/ZiHTbJ44/versions/CLw49dtN/Inspirations-1.20.1-1.5.1.13.jar",
+   "size": 1189359,
+   "sha512": "16508ba20ceb53519aec19d3a029aa40218b1bbd65e7abc1fad2c6799323bc75e0147bfed80e7ad0d866eaa2855efb395f8914a931a3b9645fd6af5ce8b4c177"
+  },
+  {
+   "path": "mods/Mantle-1.20.1-1.11.128.jar",
+   "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar",
+   "size": 1668148,
+   "sha512": "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d"
+  },
+  {
+   "path": "mods/Nullscape_1.20.x_v1.2.8.jar",
+   "url": "https://cdn.modrinth.com/data/LPjGiSO4/versions/QsRKydVt/Nullscape_1.20.x_v1.2.8.jar",
+   "size": 399214,
+   "sha512": "fcd11f20ab1b374a219e915156c8439f2d6fcabb060406f4d0a11392f945228e1c6e375f8e9e3048ac01c3a351c88bde4327e1f958bfd5ef4ab81c178f9e35da"
+  },
+  {
+   "path": "mods/Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar",
+   "url": "https://cdn.modrinth.com/data/NTi7d3Xc/versions/XVIwgA4K/Oh-The-Biomes-Weve-Gone-Forge-1.8.3.jar",
+   "size": 19072021,
+   "sha512": "975e6e170138afb8058de8ccc4d237dc3922779a0d5d26d849da8d6470eff0c7903ef67373eeae631c15dee4acbcf69c49ebeb52291be6c4de710df61419a5ce"
+  },
+  {
+   "path": "mods/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar",
+   "url": "https://cdn.modrinth.com/data/g8NOG5OR/versions/rs8XaUUr/Oh-The-Trees-Youll-Grow-forge-1.20.1-1.7.4.jar",
+   "size": 181357,
+   "sha512": "dd38a4af1a591cf2fcda2c3eedbb2f1aaae924edf443f56833595455dbe91528539ad73b5cedba398b6de095c75ec94c262d260eaef8be79a826c742a72e2ba1"
+  },
+  {
+   "path": "mods/Patchouli-1.20.1-85-FORGE.jar",
+   "url": "https://cdn.modrinth.com/data/nU0bVIaL/versions/94dtOLgZ/Patchouli-1.20.1-85-FORGE.jar",
+   "size": 642732,
+   "sha512": "15aedda4efcc553d5e3c83aa867b62554bc2fab298b43f55ed324e10507a3605f0ec2c59c01476e6d80b2a49275ef080142e43a6e663f9463b62f520960fc203"
+  },
+  {
+   "path": "mods/Placebo-1.20.1-8.6.3.jar",
+   "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/6SkuAGoz/Placebo-1.20.1-8.6.3.jar",
+   "size": 282474,
+   "sha512": "c23990465e26336f476c3b05a897bcf0c8660ae7338756b325f6bf81d0dee34b609474c62293f394acac818637ab03f92c776d104c8b8e86f3786395f5c4d623"
+  },
+  {
+   "path": "mods/Ribbits-1.20.1-Forge-3.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/8YcE8y4T/versions/RCsQFeua/Ribbits-1.20.1-Forge-3.0.5.jar",
+   "size": 2223589,
+   "sha512": "d82ffa954886abd2971672ff530e3778319a8a1e6630ca55fc9a58a1e7a8f294fbd5c9fd7752123980468bda7e28363a4c724e5d8da89d237e3c2d5ae4cbe189"
+  },
+  {
+   "path": "mods/ShoulderSurfing-Forge-1.20.1-5.3.1.jar",
+   "url": "https://cdn.modrinth.com/data/kepjj2sy/versions/NyjIxasR/ShoulderSurfing-Forge-1.20.1-5.3.1.jar",
+   "size": 436450,
+   "sha512": "93b28a35301855dfad8c423232d9626d2ed368d5b45a7f27eac65c249fc906590a0ab5750895891f1736226b1327d3cb3a90ffa07a5a18ebc67d41894ce4e841"
+  },
+  {
+   "path": "mods/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5401/804/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar",
+   "size": 246865,
+   "sha512": "226b25f05043b63e03234bf00037cf3b27a1b23d5088d81cf4d5f9250eddde7ccd1825a3581a83586bb003c7923a563cc01e58949ee27a21a3e24a889fef4b8d"
+  },
+  {
+   "path": "mods/SmartBrainLib-forge-1.20.1-1.15.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar",
+   "size": 362338,
+   "sha512": "d54142e8c8b28fe3ce5399e416df7d4a1fa1d6bb18aff66c6029bc6201dd64028539b72d0a42081a7e248b798f64ffac35f79641053249f31c0d4dac1cd28eff"
+  },
+  {
+   "path": "mods/StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar",
+   "size": 1205432,
+   "sha512": "4862fbb5a8ef001ece7b32bb84001ed971857e01ecd0c1d41fb8daf94fa3d1fbc7d8bcef89d25400cfa723b711414228719b8156db0d43d2b21107a72ed0fedb"
+  },
+  {
+   "path": "mods/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar",
+   "size": 107532,
+   "sha512": "ef0c98e3d652f420a08a8d4205661ecb61c990ff19fabe04b9a0334b6a1bc671079dde74199a847e25df96f2a8262a35f37a0fca3c8fec95f7139074734ff8f5"
+  },
+  {
+   "path": "mods/Towns-and-Towers-1.12-Fabric+Forge.jar",
+   "url": "https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar",
+   "size": 2864275,
+   "sha512": "ed734046c356bb996b628c2e0c47e64ba598c87016591fd77533069de68f27b8bfdcd2173d7d3db97f1981ebb806133c3d1751c330d539ade3d6c37ed2d5598f"
+  },
+  {
+   "path": "mods/YungsApi-1.20-Forge-4.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar",
+   "size": 370524,
+   "sha512": "7d83d94a90e55a712f6508485c044ff202916e9b9b9166b75177cb8f2eb919543bbbe1547d11c41cfd4763820f934235f47c0b26dd9e89bc1030954afa9fb889"
+  },
+  {
+   "path": "mods/YungsBetterCaves-1.20.1-Forge-2.0.7.jar",
+   "url": "https://cdn.modrinth.com/data/Dfu00ggU/versions/BO1vVvun/YungsBetterCaves-1.20.1-Forge-2.0.7.jar",
+   "size": 407680,
+   "sha512": "9d03641683c1690eb5c5ff26a37a56202289f1ef9388f68267422467523ff3297fda9212facea9806ee6f6e586a8c6c48501730d535b7d893e1500a2fc3755f5"
+  },
+  {
+   "path": "mods/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar",
+   "size": 918012,
+   "sha512": "30ce20533c9a2cc11608120dd7d5fb0f9b48e11873eb1a653d2d88022d351f2c25b316b63df0dbc693de598e0f1c768a36865e0759dbab23e2f2e36a3918470a"
+  },
+  {
+   "path": "mods/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar",
+   "size": 792381,
+   "sha512": "56bd11a7aca3bacb908381a668af8f5b574c5557c21370ace783d637c949802187110a4f5dc26afae4d9af74cdf64cee81d59fac3513a9bec3f921193fc938b8"
+  },
+  {
+   "path": "mods/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "url": "https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar",
+   "size": 806652,
+   "sha512": "433d84ca6a8f223376bc8e30c7ca2407294876c2fe8ef51fec9f12358b5b4f84c76031abba74a256eec12146817690224b141668890ebba99decd411d6b37b9c"
+  },
+  {
+   "path": "mods/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+   "size": 492998,
+   "sha512": "1e8237e0fc4dd7e00a3ad30c5c02a82eeed63aed4544310cfdee863ac95b626874773f599779b985e6e460869804c036e1336c2720fbb34a3b09445434c063c8"
+  },
+  {
+   "path": "mods/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "url": "https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+   "size": 619255,
+   "sha512": "bceefeaf84dffd7386a61118d6b1c6c2107e17e7a8f4340eff2c1f0234dba0e6d8f43903521d5a70334362ab6e4069788e5b29cf42d8ee9cd4f2a98feb64112b"
+  },
+  {
+   "path": "mods/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "url": "https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar",
+   "size": 1033262,
+   "sha512": "2c67db8caf355f2e3b4a6f2b99c64abfa3b084163b38e18aba7f8ad0fb297fab3bfa7a61cd6bff5391fdaad185ed8233f22080a2cd35f1428d2d04dbfdf10a1d"
+  },
+  {
+   "path": "mods/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+   "size": 473564,
+   "sha512": "7fbb51f761ca1a514ce95e9967bcc93c09766a8929f19029390d46b18d7e876c4354d11350a5f8410dc28e485680f4eaf1019e4bd074cff34e8cfc5b232480d4"
+  },
+  {
+   "path": "mods/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar",
+   "size": 179190,
+   "sha512": "c17d5b07ecf44aa4539bd7af37882a63ab73ec10dd2c9675ed715e7c1f0ee73ee9d9c32bfddfb67f8f3c6f8b753cb965119e31e64926ea6d50ef33f881fc61f1"
+  },
+  {
+   "path": "mods/YungsBridges-1.20-Forge-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/Ht4BfYp6/versions/KgO1gfM2/YungsBridges-1.20-Forge-4.0.3.jar",
+   "size": 136236,
+   "sha512": "2705fbaeb62115c5604719d68756f723a974ea9a62a4194771ebbea877ee715de72cefe3b01ec0d318d4d6fe2e9de87e6a7122ef21ee54d48153e84cb7bae0c6"
+  },
+  {
+   "path": "mods/YungsExtras-1.20-Forge-4.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/ZYgyPyfq/versions/h4m8J7w8/YungsExtras-1.20-Forge-4.0.3.jar",
+   "size": 200341,
+   "sha512": "2c70e8e2c8e6161139bd19d302e225f7c12dc44f9cbdd63f4a548645fe923eb16de930abe2d2f8a89bee99f31d77798b7352bbd33f3642560cad18d86d372d4f"
+  },
+  {
+   "path": "mods/[forge]ctov-3.4.14.jar",
+   "url": "https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar",
+   "size": 6772753,
+   "sha512": "66c5846c0065afb1bad3001bccaa32f58cb8e608c3914d6611a20e30fd145dd0487a6255ee410b72cfee6f28f06c19dda4216459b230ded693c2772b2576b28e"
+  },
+  {
+   "path": "mods/alexsdelight-1.5.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5028/450/alexsdelight-1.5.jar",
+   "size": 55398,
+   "sha512": "1865647b5951a7a79f9965519e716b1007d2c27bd72cf2d88cebf1fc7397367360e14272a497ad5fa9b7c59bf22dd30c4f02aeff0d36b73952d23a91b34ebd1b"
+  },
+  {
+   "path": "mods/alexsmobs-1.22.9.jar",
+   "url": "https://cdn.modrinth.com/data/2cMuAZAp/versions/XoIASRVU/alexsmobs-1.22.9.jar",
+   "size": 26350793,
+   "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04"
+  },
+  {
+   "path": "mods/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/Hw2aD01e/ars_nouveau-1.20.1-4.12.7-all.jar",
+   "size": 12430237,
+   "sha512": "f3e3abf260fb3ef4c5b6b7324c055802135f82f4c550986f4e93b1a186c9b495cd8b6396ed89ab088b95e6176c0b9e290ccc69a528c521cd1bff19935ac36836"
+  },
+  {
+   "path": "mods/ars_ocultas-1.20.1-1.2.2-all.jar",
+   "url": "https://cdn.modrinth.com/data/Tsw8vbks/versions/si2iOQut/ars_ocultas-1.20.1-1.2.2-all.jar",
+   "size": 215015,
+   "sha512": "7930d235da8769d3b0d0f05831bf8febb3be5377637c833d8350c8cef11e106383049543b09fa8f41257a45d0f4b84c8d3704978c7d81db3e9e1e4adef802c6d"
+  },
+  {
+   "path": "mods/balm-forge-1.20.1-7.3.44.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8969/708/balm-forge-1.20.1-7.3.44.jar",
+   "size": 561741,
+   "sha512": "7c308cd5379c65506832f262bf3d79f6d9efa05eeb0d537004be5e57d397509cbc9388b22385c2035bfa8f2937fd50c07fabd5664824e0bc0e2f41de71baa599"
+  },
+  {
+   "path": "mods/betterbiomeblend-forge-1.20.1-1.4.0.jar",
+   "url": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/RJ8MBd25/betterbiomeblend-forge-1.20.1-1.4.0.jar",
+   "size": 69974,
+   "sha512": "b81a2cc2ffab67a1b4e381158c138e489d8230d9b74ff2c006617010a23f761b7115cefbd7aa81ded1e3ecbaae80fd82e363c40426e311658bef618476684872"
+  },
+  {
+   "path": "mods/blueprint-1.20.1-7.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/VsM5EDoI/versions/ZQKDh6gd/blueprint-1.20.1-7.1.5.jar",
+   "size": 1160817,
+   "sha512": "124ec4edbb11f26a49aaa7a60cafeddefef64a0e3641dc6957656f7237ae1f2af848359ffb9c043d20703c35051067cbb285ecf75114ead1688a979b4d302f70"
+  },
+  {
+   "path": "mods/blur-forge-3.1.1.jar",
+   "url": "https://cdn.modrinth.com/data/o4Wx4DUB/versions/NOiJG3oF/blur-forge-3.1.1.jar",
+   "size": 177259,
+   "sha512": "9d35f532c40ca55eb054188e6293b6f57eecdb748da9bdbf68a0c2567101c09d62ac66f652602f0567247fe0fc6f5fc4d95fdc6c034ee22544d4ff2d3ae723c3"
+  },
+  {
+   "path": "mods/caelus-forge-3.2.0+1.20.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5281/700/caelus-forge-3.2.0%2B1.20.1.jar",
+   "size": 40125,
+   "sha512": "c2cd101a569fc124a3c25b692cce5825ebfce908985532dba6cb694407da09404654c7c9877ac0295327eb3351fca1d3a6088ca23ef98f76d3eabf7ad4d7d5ff"
+  },
+  {
+   "path": "mods/cfm-forge-1.20.1-7.0.0-pre36.jar",
+   "url": "https://mediafilez.forgecdn.net/files/4602/980/cfm-forge-1.20.1-7.0.0-pre36.jar",
+   "size": 2613393,
+   "sha512": "b642a26812347b86940d5afdb3e70559a4fd7bfb8e4a62985db740919363b94f99b6c0624717a7fad227b4f0ebf20c299d939cf9a7dd7c21fcaae4155929adac"
+  },
+  {
+   "path": "mods/chefs-delight-1.0.5-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/pvcsfne4/versions/2xW9d8wE/chefs-delight-1.0.5-forge-1.20.1.jar",
+   "size": 104288,
+   "sha512": "aa5a0e82b1745c32c56fd4d5b6b464f4157ce628b50125b298abe8792af253e7045e09cdf072afbb12c43cfbef7c5d5ba63da7a54438fb34e41ce6cb279a77f1"
+  },
+  {
+   "path": "mods/chisels-and-bits-forge-20.1.20.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7620/767/chisels-and-bits-forge-20.1.20.jar",
+   "size": 2104697,
+   "sha512": "01185a236e05a95c909dc91ffbaf3ef1831561230be6e6d6ddc87924adaff3bd3e4ee55a484e77bd6b1e324c8995fa7b953f03f0220649ff9471970668218d77"
+  },
+  {
+   "path": "mods/citadel-2.6.3-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/jJfV67b1/versions/lTAAe4sZ/citadel-2.6.3-1.20.1.jar",
+   "size": 3185275,
+   "sha512": "42e3fa0ddefb1ebdbba4242d81caede834cd0bbd96e4e90b12b2157a5b07c68b625f64046de1f9e1ad4d6056d3536e17207be5f4b24960582052d713b13f22c0"
+  },
+  {
+   "path": "mods/cloth-config-11.1.136-forge.jar",
+   "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/t8TXrZvZ/cloth-config-11.1.136-forge.jar",
+   "size": 1181413,
+   "sha512": "137c4af99c53d77317cbfb1cc8c49fc2761708b49d1992f51fd846960df41dde3a83519c987e081508d4ed90c603566f3d5a6cb620ad9d85b8f4de59aa9115ef"
+  },
+  {
+   "path": "mods/common-networking-forge-1.0.6-1.20.1.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8357/966/common-networking-forge-1.0.6-1.20.1.jar",
+   "size": 21714,
+   "sha512": "5f8a2e2161535c55f359b2428d7fe516930fa89af1cb65b9f5a5003c24cdcfdde8536a51da41cfbf52a5586102d8b42e4e65c8d64a858d0cdecbaa5d9e0b18f6"
+  },
+  {
+   "path": "mods/cookingforblockheads-forge-1.20.1-16.0.17.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10031/671/cookingforblockheads-forge-1.20.1-16.0.17.jar",
+   "size": 842405,
+   "sha512": "108822dd8038196b45479e63f4d9190086e27315418dd8fc189e231e4b1a17c15d1e32d5eeb4a9b727337195bb24299a3c172e25be0e9429f584dd43bc3681b3"
+  },
+  {
+   "path": "mods/corpse-forge-1.20.1-1.0.23.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7018/272/corpse-forge-1.20.1-1.0.23.jar",
+   "size": 245644,
+   "sha512": "68d746c6bca9042989109558623df2b51496ab39ce4b80a5da863a9144844e7276ddb22cb75af91d4f6a730fa6c3dc7c8cd549544fb6eb847356ed3a5dbcd524"
+  },
+  {
+   "path": "mods/cristellib-1.1.6-forge.jar",
+   "url": "https://cdn.modrinth.com/data/cl223EMc/versions/DOsSK4NK/cristellib-1.1.6-forge.jar",
+   "size": 431318,
+   "sha512": "8d5c8bb59be56c49ef0fcc3593862ad09862210e5099f39bf66c29c73f1b54b637ec6e6fa01b2e1409dafe4cc3e2f2e43d9c6113c78372f49d7c2ff71d056ca0"
+  },
+  {
+   "path": "mods/curios-forge-5.14.1+1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/IPQlZkz1/curios-forge-5.14.1%2B1.20.1.jar",
+   "size": 398066,
+   "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
+  },
+  {
+   "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/SQS2aSUl/endrem_forge-5.3.3-R-1.20.1.jar",
+   "size": 889634,
+   "sha512": "92aac4b5af4d69708ca2661cc628ab9a5f0f4b352601944451d3eaa1a46411b9dbfb312957a84a0b196550f9d9f1446acbc0c47e6d0a0279f1ff9df005f96438"
+  },
+  {
+   "path": "mods/fallingleaves-1.20.1-2.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/2JAUNCL4/versions/j5eND1ZA/fallingleaves-1.20.1-2.1.2.jar",
+   "size": 124212,
+   "sha512": "462eda39b0ae6ec6c40f8c538e30a0acf343ccb0d45eb188c77ad1410cab09b607eb9e0f7b791411aca1e6224415485ee635d5b0f83647aecbf1642bdb7b29cd"
+  },
+  {
+   "path": "mods/framework-forge-1.20.1-0.8.0.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
+   "size": 383868,
+   "sha512": "489320e5e5496a569b5c05e5b0b37c6a688f7d2166f42f88588fe433664a035d2ea8a6d270b32aa26a1018302c9066b88b39104507919800954b58d20ff850d7"
+  },
+  {
+   "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
+   "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/l8N3pwg6/geckolib-forge-1.20.1-4.8.6.jar",
+   "size": 1045192,
+   "sha512": "48492c749e3ef4ed12ee4211430e51b67c4aa05ac022fe18b498686769b430b2de925966b6739d6f277fa8c25dc92028892e4e4259d90f1816ce1415cd37113e"
+  },
+  {
+   "path": "mods/goblintraders-forge-1.20.1-1.11.5.jar",
+   "url": "https://mediafilez.forgecdn.net/files/6891/922/goblintraders-forge-1.20.1-1.11.5.jar",
+   "size": 328727,
+   "sha512": "21dab6a7dacacace13131b753e323facc93d6050650084754fd78a370b89563c886d357c7ffa405e241c717a06f704844c2938e9694d309b7a87b6164d183f38"
+  },
+  {
+   "path": "mods/guardvillagers-1.20.1-1.6.20.jar",
+   "url": "https://cdn.modrinth.com/data/H1sntfo8/versions/MOpy8RE8/guardvillagers-1.20.1-1.6.20.jar",
+   "size": 204837,
+   "sha512": "3c5a61a5d12e186dbf9ee76c23ab123e425bcea0828f04c1b07cda31b153688af26b2922a8276dd0c251f3c4019eaca715d591901a80837e39c145fc5d8aa79a"
+  },
+  {
+   "path": "mods/jei-1.20.1-forge-15.75.0.244.jar",
+   "url": "https://cdn.modrinth.com/data/u6dRKJwZ/versions/8v3RFqan/jei-1.20.1-forge-15.75.0.244.jar",
+   "size": 6629966,
+   "sha512": "dcb04b804b8bda623708f7740714ddec55d5e6bc5a657f79268c2880216f4cf2911141f61d998bb78ca5d121646a9fb5c122c686f64f2a1084ed751c3bf33910"
+  },
+  {
+   "path": "mods/journeymap-forge-1.20.1-6.0.8.jar",
+   "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/ScfRaRCZ/journeymap-forge-1.20.1-6.0.8.jar",
+   "size": 4360299,
+   "sha512": "eba2e38a791a02025367033c9519eb62f18b4571efb11cc745d26161e32500632c7d1b0cbcaa8dc4c1bc4734f347fdbf5097a200f8f0c7e53dd733082b2dcbba"
+  },
+  {
+   "path": "mods/lithostitched-forge-1.20.1-1.4.12.jar",
+   "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/Uqt1Zm1l/lithostitched-forge-1.20.1-1.4.12.jar",
+   "size": 480788,
+   "sha512": "bb96c8518cf0ccfa1210fee4f01ff38cbee09c3b7f82df330cef8fe4d2c8cfca19a1c7d36136fdd3f23804cb814317de99f907cd5880a8bf1229397e0b2ffc25"
+  },
+  {
+   "path": "mods/mcw-bridges-3.1.2-mc1.20.1forge.jar",
+   "url": "https://cdn.modrinth.com/data/GURcjz8O/versions/KImk0Oo1/mcw-bridges-3.1.2-mc1.20.1forge.jar",
+   "size": 693579,
+   "sha512": "931fa9077b5a7b286de7c08bf885e393c5632ebb499b0ff5a8d0dfe8b39edd42f6705f51e5755af7dc6a74eb08023ebf2001fe87d064aa9584057d52714815ce"
+  },
+  {
+   "path": "mods/mcw-doors-1.1.5-mc1.20.1forge.jar",
+   "url": "https://cdn.modrinth.com/data/kNxa8z3e/versions/n8BlIUm3/mcw-doors-1.1.5-mc1.20.1forge.jar",
+   "size": 1246753,
+   "sha512": "dc9180f0cfb049907be62a3d6429b7c469b4d7a44c1c5a8b9617aa673843f880c354febf22a22d4a995ea2ec9e5a75bb4628dc499bfb4a199b2b9e6a9ba39e26"
+  },
+  {
+   "path": "mods/mcw-mcwstairs-1.0.2-mc1.20.1forge.jar",
+   "url": "https://cdn.modrinth.com/data/iP3wH1ha/versions/wL67k7Aj/mcw-mcwstairs-1.0.2-mc1.20.1forge.jar",
+   "size": 554055,
+   "sha512": "cd96b04b86e026048971174b9c9588bd9ff65e8e4411a268032cbeffd646d7ae3f9ece5ac0a6bd95eb9b12de9d413003379c63916019e6befdc2f3da05690a14"
+  },
+  {
+   "path": "mods/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+   "url": "https://cdn.modrinth.com/data/C7I0BCni/versions/SSIlzrPf/mcw-mcwwindows-2.4.2-mc1.20.1forge.jar",
+   "size": 1320692,
+   "sha512": "904a1aba082944f14dd012704b5867e1da2ba51e0139c209c7dcd0303bb170f05d78626027dceec2a2d6cf607f6f1324646637d32d12bc085617d9e60fd9072c"
+  },
+  {
+   "path": "mods/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+   "url": "https://cdn.modrinth.com/data/B8jaH3P1/versions/31e80GhE/mcw-roofs-2.3.2-mc1.20.1forge.jar",
+   "size": 1864023,
+   "sha512": "ff7d8be7efb2c427dba8898ed181804b93d2d7523227a190a4c100370f485e5e734c83930b6888652c9469bf01b89a3c7fd2cd00e37c5b6021ec9bd3aa6ea3e3"
+  },
+  {
+   "path": "mods/mezz_config-1.20.1-forge-0.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/wcPo3ErK/mezz_config-1.20.1-forge-0.7.1.jar",
+   "size": 387068,
+   "sha512": "6b66d2e4e497da626deb2ed91db1688918b4f119f88e949467222713f60983e8487d07904178fd2c2fd3a8bfe8f9027903169c428b9eed414dd224f6864e559c"
+  },
+  {
+   "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
+   "url": "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar",
+   "size": 2239688,
+   "sha512": "c316dc1e00943f6916410fe43756d7198f87d699ec5c859f35f4f5b1755d7b62b1877a36a30be15c09fe9c00173fa1b396ac4124e1d47e3e0088d1838464e03e"
+  },
+  {
+   "path": "mods/moonlight-1.20-2.16.39-forge.jar",
+   "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/rF6052yd/moonlight-1.20-2.16.39-forge.jar",
+   "size": 1423451,
+   "sha512": "972d18375a4d028e421d755c111d0a523787b831fabb3160d5c5eced0df9b863f2fb515582b6fc117995c2abf908e17eb6fd17e88cf62e0c8f6adcbd777a3f17"
+  },
+  {
+   "path": "mods/mowziesmobs-1.8.2.jar",
+   "url": "https://cdn.modrinth.com/data/BFbX9xcm/versions/acYEfsJa/mowziesmobs-1.8.2.jar",
+   "size": 36033850,
+   "sha512": "c1c5f7b8cba4dbbe57f8eb7150bea94a72076ef4ae923adf7fe1147eef703e4fedc7914a12d51fb4152faccaad94c4053ce3ff21cca8905bf2da17de61db43b0"
+  },
+  {
+   "path": "mods/naturalist-5.0pre2+forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/F8BQNPWX/versions/LbtmTtvK/naturalist-5.0pre2%2Bforge-1.20.1.jar",
+   "size": 3793857,
+   "sha512": "431f72f970c53827d2e69cda078d327dc538700b0bc2588c98cee47c81c923f6a8709a3d2520bfd8485e6a934c426839239809e5cad5541e1de6ea55726f6c5a"
+  },
+  {
+   "path": "mods/occultism-1.20.1-1.158.0.jar",
+   "url": "https://cdn.modrinth.com/data/sbJh4AZw/versions/hs5pHmiU/occultism-1.20.1-1.158.0.jar",
+   "size": 3960907,
+   "sha512": "cd67823def83291dd4163a78d0bb97183fbe8e17a8f38077433b7978630160b96319e9769b4b9dbce7126da8dc412c7919e3e62f97df5f3f32e6982005560bc9"
+  },
+  {
+   "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar",
+   "size": 6689588,
+   "sha512": "40fd537c4d6a85140d1132af6f36bb3b857ee34e41d6688a6ba3809ab3a63a7e4aece9e59d7fc3603b0a3130deb9af0593bca3683f888dd64eb4fa3ba492c8ad"
+  },
+  {
+   "path": "mods/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "url": "https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar",
+   "size": 136923,
+   "sha512": "2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3"
+  },
+  {
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10094/319/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
+   "size": 1347474,
+   "sha512": "dc36597b8f223e5969770cccfb9bd3184fb1288fd1d10207dabff67ba154558b56e9980b965966bd2313d9f1b6e7b6fc7e79881577b8ab1a824cc0d7406d9274"
+  },
+  {
+   "path": "mods/sophisticatedcore-1.20.1-1.5.43.2516.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10093/922/sophisticatedcore-1.20.1-1.5.43.2516.jar",
+   "size": 1810420,
+   "sha512": "0a91d5ddc672bf20fe58e4fcb460243c5d989b6bf4ff2d28e52adecbfb1d587aebb022814efaf3f26db3a1865052b1fa534b2a51a5c30813464cf28f342a74c5"
+  },
+  {
+   "path": "mods/thedigimod-BETA-1.20.1-1.8.3.jar",
+   "url": "https://cdn.modrinth.com/data/YEZBvWbe/versions/k6GTIQAs/thedigimod-BETA-1.20.1-1.8.3.jar",
+   "size": 3233542,
+   "sha512": "ef0f269bcd0dff2003033afe2e448366cb7c1d637a0ffe30686bba5c3856e2762a3c9d6c2f19b83c73c1c7d2dbe53e1276909495b7cec82a3a4a9d279ed6b602"
+  },
+  {
+   "path": "mods/tidal-towns-2.0.jar",
+   "url": "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar",
+   "size": 586133,
+   "sha512": "05381c776c16a535cb2500ad062b2acd4261a0069a84c654fe2257f08adf549db198b7fe9d9cc9cf8a375e32f48108d5e3bb5691f80c57be1384f9b3d368e013"
+  },
+  {
+   "path": "mods/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "url": "https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar",
+   "size": 23332091,
+   "sha512": "340b42ca27cac8c011a97eff5999b675e5f7e13f9d5b035ca94767ce3868d2168dd3ad81448a2d5e7bdf06cf08ed6b4bcf90edf8df68e452d222448868aa6a7c"
+  },
+  {
+   "path": "mods/upgrade_aquatic-1.20.1-6.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/gTuTFFyz/versions/nWAYgQaF/upgrade_aquatic-1.20.1-6.0.3.jar",
+   "size": 4981396,
+   "sha512": "a24616ae779f8e62e6cfb51856b183ef2881824f2a17c3d08dee03ed04331c189b1554c512d42cf3370cac9745228647fcca93bc164d9a7a027b7af2a4a4dfb3"
+  },
+  {
+   "path": "mods/voicechat-forge-1.20.1-2.6.22.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar",
+   "size": 4923439,
+   "sha512": "e3c262c90114c4a7a6d76f384a3a935cfea8ecb3a71d5ef563de8739ba866769fcfe52bb9078a6149d7a55b0041c7426f8332bda8acc73ae99f7795bffeef191"
+  },
+  {
+   "path": "mods/waystones-forge-1.20.1-14.1.21.jar",
+   "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
+   "size": 536782,
+   "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047"
+  }
+ ],
+ "endpoint": "https://raw.githubusercontent.com/TempestSai/Mods/main/pack-forge/manifest.json"
+}
