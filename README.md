@@ -8,7 +8,7 @@ Minecraft **1.21.1** + Fabric modpack for the SAI REALM server: Cobblemon and Di
 2. Run it. It finds the launchers on your PC and adds **SAI REALM** to each:
    **SKLauncher**, **TLauncher**, **CurseForge**, the **Minecraft Launcher** and **Prism Launcher**.
    It downloads the whole pack by itself (about 770 MB).
-3. Open your launcher and play **SAI REALM** (in TLauncher it is listed as `sai-realm`).
+3. Open your launcher and play **SAI REALM** (TLauncher opens with it already selected: `Release sai-realm`).
    Then **Multiplayer** → **SAI REALM** → **Join**. No password, no commands.
 
 Updates install themselves every time the game starts. Close the game before running setup again.
@@ -41,7 +41,7 @@ B: backpack · H: accessories · V: voice chat · G: voice group · J: map.
 2. شغّله. يجد اللانشرات الموجودة في جهازك ويضيف **SAI REALM** لكل واحد منها:
    **SKLauncher** و **TLauncher** و **CurseForge** و **Minecraft Launcher** و **Prism Launcher**.
    ويحمّل المود باك كاملًا بنفسه (حوالي 770 ميجا).
-3. افتح اللانشر والعب **SAI REALM** (في TLauncher اسمها `sai-realm`).
+3. افتح اللانشر والعب **SAI REALM** (في TLauncher تكون مختارة جاهزة باسم `Release sai-realm`).
    ثم **Multiplayer** ← **SAI REALM** ← **Join**. بدون كلمة سر وبدون أوامر.
 
 التحديثات تنزل تلقائيًا كل ما تشغّل اللعبة. أغلق اللعبة قبل ما تشغّل برنامج التثبيت مرة ثانية.
