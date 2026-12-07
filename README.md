@@ -6,12 +6,13 @@ Occultism, Farmer's Delight, furniture, backpacks, waystones and more (88 mods).
 
 ## Easiest: one-click setup (Windows)
 
-1. Download **[SAI REALM Setup.exe](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Setup.exe)**.
+1. Download **[SAI-REALM-Setup.exe](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Setup.exe)**.
 2. Run it. If you have more than one launcher, pick the one you play with: **SKLauncher**, **TLauncher**,
    **SKLauncher classic**, the **Minecraft Launcher**, **Prism Launcher** or **CurseForge**. **SAI REALM** goes into
-   that one only. It installs Forge and downloads the pack by itself (about 270 MB).
+   that one only. It installs Forge and downloads the pack by itself (about 269 MB).
 3. Press **PLAY**: it opens your launcher with **SAI REALM** ready (in TLauncher pick `1.20.1-sai-realm` and press
-   **Enter the game**). Then **Multiplayer** → **SAI REALM** → **Join**. No password, no commands.
+   **Enter the game**). Then **Multiplayer** → **Add Server**: enter the server address your group shares with
+   you → **Done** → **Join Server**. No password, no commands.
    To play with another launcher later, run the setup again and pick it.
 
 Updates install themselves every time the game starts. Close the game before running setup again.
@@ -25,20 +26,28 @@ your old SAI REALM files are kept in a backup folder, nothing is deleted.
 
 **[SAI-REALM-Manual-Install.zip](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Manual-Install.zip)**
 
-1. In your launcher create an installation: **Minecraft 1.20.1** with **Forge 47.4.28** (any Forge 47.4.x), with its
-   **own game folder** and **6 GB** of memory (at least 4 GB). Start it once, then close the game.
-2. Extract **everything** from the zip into that game folder.
-3. Windows: double-click **Install SAI REALM mods.bat**. macOS / Linux: run `bash install-mods.sh` in the game folder.
-   It downloads the 88 mods (about 270 MB) from their official pages and checks every file. Run it again to update.
-4. Start the game → **Multiplayer** → **SAI REALM** → **Join**.
+1. In your launcher create an installation: **Minecraft 1.20.1** with **Forge 47.4.28** (Forge 47.4.0 or newer works; older Forge does not), with its
+   **own game folder** and memory: **6 GB** with 16 GB of RAM or more, 5 GB with 12 GB, 4 GB with 8 GB, 3 GB with
+   less. Start it once, then close the game.
+2. Extract **everything** from the zip **directly** into that game folder: README.txt must end up next to options.txt.
+   macOS: move the files out of the folder the zip opens into, and for its **config** folder move the files inside
+   it, not the folder (Finder's "Replace" for a folder deletes what was in it).
+3. Windows: double-click **Install SAI REALM mods.bat**. macOS / Linux: open Terminal, type `bash` and a space, drag
+   **install-mods.sh** from the game folder into the window, press Enter. It downloads the 88 mods (about
+   269 MB) from their official pages and checks every file. Run it again to update: it always brings the mods
+   up to the newest pack.
+4. Start the game → **Multiplayer** → **Add Server**: enter the server address your group shares with you →
+   **Done** → **Join Server**.
 
 The zip has the full steps in README.txt. The mods themselves are not inside it: many of their licences do not allow
-uploading them anywhere else, so the script gets them from their authors' own pages.
+uploading them anywhere else, so the script gets them from their authors' own pages. To put them in by hand instead:
+**[the current list of mods with their download links](pack-forge/MODS.md)**.
 
 ## Prism Launcher / MultiMC (any system)
 
 **[SAI-REALM-Prism-Instance.zip](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Prism-Instance.zip)**:
-Prism → **Add Instance** → **Import** → choose the zip → **Launch**. The first start downloads the mods (about 270 MB).
+Prism → **Add Instance** → **Import** → choose the zip → **OK** → **Launch**. The first start downloads the mods
+(about 269 MB).
 
 ## Digimon keys
 
@@ -55,12 +64,13 @@ Prism → **Add Instance** → **Import** → choose the zip → **Launch**. The
 
 ## الأسهل: برنامج التثبيت (ويندوز)
 
-1. حمّل **[SAI REALM Setup.exe](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Setup.exe)**.
+1. حمّل **[SAI-REALM-Setup.exe](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Setup.exe)**.
 2. شغّله. إذا عندك أكثر من لانشر، اختر اللي تلعب فيه: **SKLauncher** أو **TLauncher** أو **SKLauncher classic**
    أو **Minecraft Launcher** أو **Prism Launcher** أو **CurseForge**. ينضاف **SAI REALM** لهذا اللانشر فقط،
-   ويثبّت Forge ويحمّل المود باك بنفسه (حوالي 270 ميجا).
+   ويثبّت Forge ويحمّل المود باك بنفسه (حوالي 269 ميجا).
 3. اضغط **PLAY**: يفتح اللانشر و **SAI REALM** جاهزة (في TLauncher اختر `1.20.1-sai-realm` واضغط
-   **Enter the game**). ثم **Multiplayer** ← **SAI REALM** ← **Join**. بدون كلمة سر وبدون أوامر.
+   **Enter the game**). بعدها **Multiplayer** ثم **Add Server**: اكتب عنوان السيرفر اللي تعطيك إياه المجموعة،
+   ثم **Done** ثم **Join Server**. بدون كلمة سر وبدون أوامر.
    إذا تبي تلعب بلانشر ثاني بعدين، شغّل برنامج التثبيت مرة ثانية واختره.
 
 التحديثات تنزل تلقائيًا كل ما تشغّل اللعبة. أغلق اللعبة قبل ما تشغّل برنامج التثبيت مرة ثانية.
@@ -74,20 +84,28 @@ Prism → **Add Instance** → **Import** → choose the zip → **Launch**. The
 
 **[SAI-REALM-Manual-Install.zip](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Manual-Install.zip)**
 
-1. في اللانشر سوِّ نسخة: **ماينكرافت 1.20.1** مع **Forge 47.4.28** (أي Forge 47.4.x)، مع **مجلد لعب خاص فيها**
-   و **6 جيجا** رام (4 على الأقل). شغّلها مرة وحدة ثم أغلق اللعبة.
-2. فك ضغط **كل** محتويات الملف داخل مجلد اللعب هذا.
-3. ويندوز: اضغط مرتين على **Install SAI REALM mods.bat**. ماك / لينكس: شغّل `bash install-mods.sh` داخل مجلد اللعب.
-   يحمّل الـ 88 مود (حوالي 270 ميجا) من صفحاتها الرسمية ويفحص كل ملف. شغّله مرة ثانية للتحديث.
-4. شغّل اللعبة ← **Multiplayer** ← **SAI REALM** ← **Join**.
+1. في اللانشر سوِّ نسخة: **ماينكرافت 1.20.1** مع **Forge 47.4.28** (يشتغل Forge 47.4.0 أو أحدث، والأقدم لا)، مع **مجلد لعبة خاص فيها**،
+   والذاكرة: **6 جيجا** إذا جهازك فيه 16 جيجا رام أو أكثر، 5 مع 12، 4 مع 8، و 3 مع أقل. شغّلها مرة وحدة ثم أغلق
+   اللعبة.
+2. فك ضغط **كل** محتويات الملف **مباشرة** داخل مجلد اللعبة هذا: لازم يكون README.txt بجانب options.txt.
+   في الماك: انقل الملفات من المجلد اللي يطلع لما تفتح الملف، ومن مجلد **config** انقل الملفات اللي داخله مو المجلد
+   نفسه ("Replace" في Finder لمجلد كامل يحذف اللي كان فيه).
+3. ويندوز: اضغط مرتين على **Install SAI REALM mods.bat**. ماك / لينكس: افتح Terminal، اكتب `bash` ومسافة، واسحب
+   **install-mods.sh** من مجلد اللعبة إلى النافذة، واضغط Enter. يحمّل الـ 88 مود (حوالي 269 ميجا) من صفحاتها
+   الرسمية ويفحص كل ملف. شغّله مرة ثانية للتحديث: يجيب دائماً مودات أحدث نسخة من المود باك.
+4. شغّل اللعبة ثم **Multiplayer** ثم **Add Server**: اكتب عنوان السيرفر اللي تعطيك إياه المجموعة، ثم **Done**
+   ثم **Join Server**.
 
 الخطوات كاملة موجودة في README.txt داخل الملف. المودات نفسها مو داخل الملف: رخص كثير منها ما تسمح برفعها في
-مكان آخر، فالسكربت يحمّلها من صفحات أصحابها مباشرة.
+مكان آخر، فالسكربت يحمّلها من صفحات أصحابها مباشرة. للتثبيت باليد:
+**[قائمة المودات الحالية مع روابط تحميلها](pack-forge/MODS.md)**.
 
 ## Prism Launcher / MultiMC
 
-**[SAI-REALM-Prism-Instance.zip](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Prism-Instance.zip)**:
-في Prism ← **Add Instance** ← **Import** ← اختر الملف ← **Launch**. أول تشغيل يحمّل المودات (حوالي 270 ميجا).
+**[SAI-REALM-Prism-Instance.zip](https://github.com/TempestSai/Mods/releases/latest/download/SAI-REALM-Prism-Instance.zip)**
+
+في Prism اضغط **Add Instance** ثم **Import** ثم اختر الملف ثم **OK** ثم **Launch**. أول تشغيل يحمّل المودات (حوالي
+269 ميجا).
 
 ## أزرار الديجيمون
 
