@@ -8,7 +8,7 @@
  "files": [
   {
    "path": "config/simplebackups-common.toml",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/efca69008f06821290897668b2862fe8c8dd3de8/pack-forge/files/config/simplebackups-common.toml",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/59cd32d8b0582c57806df4f6242607ed1271b201/pack-forge/files/config/simplebackups-common.toml",
    "size": 3857,
    "sha512": "a52fe7b99068bba964066bd9270ab31543ca702637501480b1b99946250d38017662b375206c2cb6cf83aa66ca9a6a21c5fe19800c9a197a976deab7e53463b7",
    "policy": "seed"
