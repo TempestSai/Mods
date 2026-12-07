@@ -440,10 +440,10 @@ element {
   auto_sizing_base_screen_height = 1440
   sticky_anchor = false
   anchor_point = top-centered
-  x = -161
-  y = 18
-  width = 322
-  height = 47
+  x = -40
+  y = 12
+  width = 80
+  height = 56
   stay_on_screen = true
   element_loading_requirement_container_identifier = 4cfbaa71-bc25-4824-a269-487f2754bbd6-1746104621713
   [loading_requirement_container_meta:4cfbaa71-bc25-4824-a269-487f2754bbd6-1746104621713] = [groups:][instances:]
