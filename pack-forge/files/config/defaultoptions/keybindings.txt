@@ -1,0 +1,10 @@
+# SAI REALM (Forge 1.20.1): default keys Default Options gives to keys a player has never set. The friends' own keys
+# stay as they are; only keys of mods we added that would clash are listed here. Format as Default Options 18.0.5
+# writes it itself: key_<name>:<key>:<modifier>.
+# Oculus' "Reload Shaders" defaults to R, which is The Digimod's Digivice (and Chisels & Bits' tool menu): unbound.
+# Shaders are reloaded with the button on the shader screen (Oculus' K = shaders on/off and O = shader menu are free).
+key_iris.keybind.reload:key.keyboard.unknown:NONE
+# Structurize (MineColonies' build tool) "Mirror" defaults to M, which is Simple Voice Chat's mute key: keypad *, beside
+# Structurize's own keypad + and - (preview up/down); the build tool window has a mirror button too. Its arrow keys
+# stay: Shoulder Surfing's camera keys on the arrows only act in its over-the-shoulder view (InputHandler 5.3.1).
+key_key.structurize.mirror:key.keyboard.keypad.multiply:NONE
