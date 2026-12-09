@@ -1,14 +1,27 @@
 {
  "format": 1,
  "name": "SAI REALM",
- "version": "3b85db38b1865cf7",
+ "version": "d4c19f117e6a1010",
  "minecraft": "1.20.1",
  "loader": "forge",
  "loader_version": "47.4.28",
  "files": [
   {
+   "path": "config/defaultoptions/keybindings.txt",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/defaultoptions/keybindings.txt",
+   "size": 977,
+   "sha512": "1e7e95386740bb1249d0c14f34b84b59d3ccf1eb520e4d5fa9bf536b2bb57531f28061019d05e46171e9c5ef7b0aefcfe46c20dbe4d777f5623245db5c4d4daa"
+  },
+  {
+   "path": "config/oculus.properties",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/oculus.properties",
+   "size": 240,
+   "sha512": "8fcbdeeae069f5fac83e76c1e48c28972fbe1a3fcdb14d1368b129e5ed3c42a03e8b6250bbdbb15fbf35a8e3f7ec9666cfaabcd02f2d151494722cb02aab7ff0",
+   "policy": "seed"
+  },
+  {
    "path": "config/simplebackups-common.toml",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/4fad5b930ed6b79e1e61935b70345689bc0a3a1e/pack-forge/files/config/simplebackups-common.toml",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/simplebackups-common.toml",
    "size": 3857,
    "sha512": "a52fe7b99068bba964066bd9270ab31543ca702637501480b1b99946250d38017662b375206c2cb6cf83aa66ca9a6a21c5fe19800c9a197a976deab7e53463b7",
    "policy": "seed"
@@ -260,6 +273,12 @@
    "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04"
   },
   {
+   "path": "mods/architectury-9.2.14-forge.jar",
+   "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
+   "size": 580602,
+   "sha512": "cf67f2050cafa00f0bee42e6d7bef77fdb808ac4f71742f7b4d6d5c1e6ffb49561a5a252f332d2b78a9767bdb5faa284611790dba303fbdc736ae36d794f61c7"
+  },
+  {
    "path": "mods/ars_nouveau-1.20.1-4.12.7-all.jar",
    "url": "https://cdn.modrinth.com/data/TKB6INcv/versions/Hw2aD01e/ars_nouveau-1.20.1-4.12.7-all.jar",
    "size": 12430237,
@@ -282,6 +301,12 @@
    "url": "https://cdn.modrinth.com/data/Rs6c7WyL/versions/RJ8MBd25/betterbiomeblend-forge-1.20.1-1.4.0.jar",
    "size": 69974,
    "sha512": "b81a2cc2ffab67a1b4e381158c138e489d8230d9b74ff2c006617010a23f761b7115cefbd7aa81ded1e3ecbaae80fd82e363c40426e311658bef618476684872"
+  },
+  {
+   "path": "mods/blockui-1.20.1-1.0.193.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7541/343/blockui-1.20.1-1.0.193.jar",
+   "size": 391010,
+   "sha512": "a2f2cbedda37dfa9f4a5848acf01fac220b4b5f764d4343ad6967a1c9d66ab51a2ed4e34b487ebf66106a52387cf8288d1d0b2c0f813dccb042b8c24fd219b73"
   },
   {
    "path": "mods/blueprint-1.20.1-7.1.5.jar",
@@ -362,6 +387,24 @@
    "sha512": "1373f95fd111c977db2f6adcef8e4eb486a2d926a3e17374692dee4ac3d65857de6446c16922b531aa5ace2c23c666a7fcc28c720b2917c1e04808d15648ba87"
   },
   {
+   "path": "mods/defaultoptions-forge-1.20.1-18.0.5.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8286/304/defaultoptions-forge-1.20.1-18.0.5.jar",
+   "size": 101393,
+   "sha512": "6783a66eb2cf08af36c5026fc8899fdc928a9d6f06f7a5ffb8fbe9057568b5bcb644ba5bd8b170163a846b5f5bce9677a58df8b1e1cfd656f7999d51ba6c3d1c"
+  },
+  {
+   "path": "mods/domum_ornamentum-1.20.1-1.0.296-universal.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7585/567/domum_ornamentum-1.20.1-1.0.296-universal.jar",
+   "size": 1141555,
+   "sha512": "1f86a7d864f685598d3d5e9b79f194fa9fa07fb17657302f7e17f27f40017cb1ea043e6bc43793283a17489e20021c05562e32c438578e8645f54eebb5b77db8"
+  },
+  {
+   "path": "mods/embeddium-0.3.31+mc1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/sk9rgfiA/versions/UTbfe5d1/embeddium-0.3.31%2Bmc1.20.1.jar",
+   "size": 1320675,
+   "sha512": "ffbf2da4685260a4d5c14c621708bd20722563f084f042d3dfb0a7b87f048e39299648c854a93939129da0d23a15a91ec628560d601e76074b08e275f6e132e9"
+  },
+  {
    "path": "mods/endrem_forge-5.3.3-R-1.20.1.jar",
    "url": "https://cdn.modrinth.com/data/ZJTGwAND/versions/SQS2aSUl/endrem_forge-5.3.3-R-1.20.1.jar",
    "size": 889634,
@@ -378,6 +421,24 @@
    "url": "https://mediafilez.forgecdn.net/files/7573/740/framework-forge-1.20.1-0.8.0.jar",
    "size": 383868,
    "sha512": "489320e5e5496a569b5c05e5b0b37c6a688f7d2166f42f88588fe433664a035d2ea8a6d270b32aa26a1018302c9066b88b39104507919800954b58d20ff850d7"
+  },
+  {
+   "path": "mods/ftb-library-forge-2001.2.13.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8226/927/ftb-library-forge-2001.2.13.jar",
+   "size": 780558,
+   "sha512": "433c890fc64b31f140cdb92c6f03f78400bcc105229d1026dbbecb027ff75a8e2f94af5b1eef083d7cf3d37a9afa176731bc59cfeb771d01738353f9f1c113bf"
+  },
+  {
+   "path": "mods/ftb-quests-forge-2001.4.22.jar",
+   "url": "https://mediafilez.forgecdn.net/files/8078/538/ftb-quests-forge-2001.4.22.jar",
+   "size": 1255469,
+   "sha512": "7ffec667d4bb73e33e1815655361c93a7564d9040af937b26035bfa3cc26f6125962f173c623eb71cf949b0b0a49181a0459648007b3054e97150bd72fcc0bf8"
+  },
+  {
+   "path": "mods/ftb-teams-forge-2001.3.2.jar",
+   "url": "https://mediafilez.forgecdn.net/files/7499/810/ftb-teams-forge-2001.3.2.jar",
+   "size": 252579,
+   "sha512": "45f8980fa1cfcb7cd772f6a03abb0ac680f7c502dc569839e325553dcaa9105148a2c27a214cd1f1131f6b06bca957f8dd01dfb4a1ccb8e13d49502513480cae"
   },
   {
    "path": "mods/geckolib-forge-1.20.1-4.8.6.jar",
@@ -452,6 +513,12 @@
    "sha512": "6b66d2e4e497da626deb2ed91db1688918b4f119f88e949467222713f60983e8487d07904178fd2c2fd3a8bfe8f9027903169c428b9eed414dd224f6864e559c"
   },
   {
+   "path": "mods/minecolonies-1.20.1-1.1.1318.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9624/306/minecolonies-1.20.1-1.1.1318.jar",
+   "size": 78218351,
+   "sha512": "86254a01802cef5c5516eadf7cd1d13ff03c8178dbe4d2a82246e9d0930dc8fc940f0d21228d91e982400f3b2eea2dfc92fbdae197cbdc06ecae9ea4f07cce66"
+  },
+  {
    "path": "mods/modonomicon-1.20.1-forge-1.79.3.jar",
    "url": "https://cdn.modrinth.com/data/692GClaE/versions/J0YtwRxM/modonomicon-1.20.1-forge-1.79.3.jar",
    "size": 2239688,
@@ -482,6 +549,18 @@
    "sha512": "cd67823def83291dd4163a78d0bb97183fbe8e17a8f38077433b7978630160b96319e9769b4b9dbce7126da8dc412c7919e3e62f97df5f3f32e6982005560bc9"
   },
   {
+   "path": "mods/oculus-mc1.20.1-1.8.0.jar",
+   "url": "https://cdn.modrinth.com/data/GchcoXML/versions/iQ1SwGc3/oculus-mc1.20.1-1.8.0.jar",
+   "size": 2851119,
+   "sha512": "1bb4ac77400d6684347988ed298a692c2cb15cf7923693607eb8739b171a20fef7412259e9e157111d9ce21779badab386029956f7d2283a9e611722a373e9d5"
+  },
+  {
+   "path": "mods/prefab-1.10.0.2.jar",
+   "url": "https://cdn.modrinth.com/data/pTJ1ZloG/versions/KBaiAoAd/prefab-1.10.0.2.jar",
+   "size": 8864493,
+   "sha512": "855ceebb25f5cf7e0833c700345eec3f8df3ce357593b1329240a5ae011d08e1bd414df8ef0b7376ff2f097bea0b790dad57dc467df838ddea4a20908798d44e"
+  },
+  {
    "path": "mods/refurbished_furniture-forge-1.20.1-1.0.20.jar",
    "url": "https://mediafilez.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar",
    "size": 6689588,
@@ -504,6 +583,12 @@
    "url": "https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar",
    "size": 1810715,
    "sha512": "67ca511412907560c03f4b967aacc2eee26aa9b4572b1c8641c8cabaaf096dc2a45b6ae672026d2fe94f47da2d10f09c1c27c4f7faf758a16200269535364d91"
+  },
+  {
+   "path": "mods/structurize-1.20.1-1.0.826.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9680/13/structurize-1.20.1-1.0.826.jar",
+   "size": 1130256,
+   "sha512": "9df738735859112e84a08dc356c2e38114749a740886f0b5bcdb9fad7a09360c4bedb6454048642e93c79da45ac854cdf7296ab5e41b6cb6c97358ab762a8744"
   },
   {
    "path": "mods/thedigimod-BETA-1.20.1-1.8.3.jar",
@@ -540,6 +625,30 @@
    "url": "https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar",
    "size": 536782,
    "sha512": "3798eef2f81c2f6066d9dc2dc22bbe9d1c4b62d5aa494c592ffe67ee7f4fb8021361505b3c0b1358d4f9af27e50b1f12d29afb3b4b0b362b5ab227e8be171047"
+  },
+  {
+   "path": "shaderpacks/BSL.zip",
+   "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/UOovZBcu/BSL_v10.1.9.zip",
+   "size": 1137645,
+   "sha512": "859cce5cb6f4601bdf3e26b94411d3434e080c3af71086910eea558f00b1e5f8fd318efe8294caf408a54e1e6e0e7a04e738948bdeefb493de48e23ce88dd250"
+  },
+  {
+   "path": "shaderpacks/ComplementaryReimagined.zip",
+   "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+   "size": 567666,
+   "sha512": "0dd864b05e7682b7321111ffce667b7599bf61f8e99a53790a5fd6911cd16809e4b8f381b5d6b316e930e14eafafe1eb8b6e69a99c51459f931078edb224321e"
+  },
+  {
+   "path": "shaderpacks/ComplementaryUnbound.zip",
+   "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+   "size": 567670,
+   "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02"
+  },
+  {
+   "path": "shaderpacks/MakeUp-UltraFast.zip",
+   "url": "https://cdn.modrinth.com/data/izsIPI7a/versions/lmC9ppNR/MakeUp-UltraFast-9.6b.zip",
+   "size": 406863,
+   "sha512": "a44b5d1fc74d62aae61b91c76ee84d2213547586b79119ab84926b78e30cafd01ed7ded3451f478fd1634f2e7026e839b828a4eb197ccf4408f599d23dc2dce4"
   }
  ],
  "endpoint": "https://raw.githubusercontent.com/TempestSai/Mods/main/pack-forge/manifest.json"
