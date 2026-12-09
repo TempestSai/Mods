@@ -1,5 +1,5 @@
 # SAI REALM mods: path<TAB>size<TAB>sha512<TAB>url, one per line (read by install-mods.sh and sai-realm-mods.ps1)
-# pack	7e175e24e2c4e9e9
+# pack	3b85db38b1865cf7
 # game	forge	1.20.1
 mods/[forge]ctov-3.4.14.jar	6772753	66c5846c0065afb1bad3001bccaa32f58cb8e608c3914d6611a20e30fd145dd0487a6255ee410b72cfee6f28f06c19dda4216459b230ded693c2772b2576b28e	https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar
 mods/alexsdelight-1.5.jar	55398	1865647b5951a7a79f9965519e716b1007d2c27bd72cf2d88cebf1fc7397367360e14272a497ad5fa9b7c59bf22dd30c4f02aeff0d36b73952d23a91b34ebd1b	https://mediafilez.forgecdn.net/files/5028/450/alexsdelight-1.5.jar
@@ -66,8 +66,8 @@ mods/ShoulderSurfing-Forge-1.20.1-5.3.1.jar	436450	93b28a35301855dfad8c423232d96
 mods/SimpleBackups-1.20.1-3.1.24.jar	51010	d6f66009bba423f3a3e6bc01f0d0e127de4530ae41d2013bbf520d2d8ef374e021fc63f75c3ba923e8c5ddca18f40fa13f2243ac6fdcc3c7fb79247eb284f66f	https://cdn.modrinth.com/data/fzSKSXVK/versions/27zw3anx/SimpleBackups-1.20.1-3.1.24.jar
 mods/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar	246865	226b25f05043b63e03234bf00037cf3b27a1b23d5088d81cf4d5f9250eddde7ccd1825a3581a83586bb003c7923a563cc01e58949ee27a21a3e24a889fef4b8d	https://mediafilez.forgecdn.net/files/5401/804/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar
 mods/SmartBrainLib-forge-1.20.1-1.15.jar	362338	d54142e8c8b28fe3ce5399e416df7d4a1fa1d6bb18aff66c6029bc6201dd64028539b72d0a42081a7e248b798f64ffac35f79641053249f31c0d4dac1cd28eff	https://mediafilez.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar
-mods/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar	1347474	dc36597b8f223e5969770cccfb9bd3184fb1288fd1d10207dabff67ba154558b56e9980b965966bd2313d9f1b6e7b6fc7e79881577b8ab1a824cc0d7406d9274	https://mediafilez.forgecdn.net/files/10094/319/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar
-mods/sophisticatedcore-1.20.1-1.5.43.2516.jar	1810420	0a91d5ddc672bf20fe58e4fcb460243c5d989b6bf4ff2d28e52adecbfb1d587aebb022814efaf3f26db3a1865052b1fa534b2a51a5c30813464cf28f342a74c5	https://mediafilez.forgecdn.net/files/10093/922/sophisticatedcore-1.20.1-1.5.43.2516.jar
+mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar	1350435	c9663ba6deeb2c120fda067e82df100fe06be327801fc403cdfff0972301ebbb81e9f5a79321aa4047077e70bfb48402310e8931583890ae9c9b1251544dd3f5	https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar
+mods/sophisticatedcore-1.20.1-1.5.44.2519.jar	1810715	67ca511412907560c03f4b967aacc2eee26aa9b4572b1c8641c8cabaaf096dc2a45b6ae672026d2fe94f47da2d10f09c1c27c4f7faf758a16200269535364d91	https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar
 mods/StorageDrawers-forge-1.20.1-12.15.1.jar	1205432	4862fbb5a8ef001ece7b32bb84001ed971857e01ecd0c1d41fb8daf94fa3d1fbc7d8bcef89d25400cfa723b711414228719b8156db0d43d2b21107a72ed0fedb	https://mediafilez.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar
 mods/TerraBlender-forge-1.20.1-3.0.1.10.jar	107532	ef0c98e3d652f420a08a8d4205661ecb61c990ff19fabe04b9a0334b6a1bc671079dde74199a847e25df96f2a8262a35f37a0fca3c8fec95f7139074734ff8f5	https://mediafilez.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar
 mods/thedigimod-BETA-1.20.1-1.8.3.jar	3233542	ef0f269bcd0dff2003033afe2e448366cb7c1d637a0ffe30686bba5c3856e2762a3c9d6c2f19b83c73c1c7d2dbe53e1276909495b7cec82a3a4a9d279ed6b602	https://cdn.modrinth.com/data/YEZBvWbe/versions/k6GTIQAs/thedigimod-BETA-1.20.1-1.8.3.jar

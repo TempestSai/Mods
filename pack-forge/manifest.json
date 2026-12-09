@@ -1,14 +1,14 @@
 {
  "format": 1,
  "name": "SAI REALM",
- "version": "7e175e24e2c4e9e9",
+ "version": "3b85db38b1865cf7",
  "minecraft": "1.20.1",
  "loader": "forge",
  "loader_version": "47.4.28",
  "files": [
   {
    "path": "config/simplebackups-common.toml",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/ae4ef27d83d9e2f0e8f5a7a34ad1d879b5ff5b4b/pack-forge/files/config/simplebackups-common.toml",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/4fad5b930ed6b79e1e61935b70345689bc0a3a1e/pack-forge/files/config/simplebackups-common.toml",
    "size": 3857,
    "sha512": "a52fe7b99068bba964066bd9270ab31543ca702637501480b1b99946250d38017662b375206c2cb6cf83aa66ca9a6a21c5fe19800c9a197a976deab7e53463b7",
    "policy": "seed"
@@ -494,16 +494,16 @@
    "sha512": "2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3"
   },
   {
-   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
-   "url": "https://mediafilez.forgecdn.net/files/10094/319/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar",
-   "size": 1347474,
-   "sha512": "dc36597b8f223e5969770cccfb9bd3184fb1288fd1d10207dabff67ba154558b56e9980b965966bd2313d9f1b6e7b6fc7e79881577b8ab1a824cc0d7406d9274"
+   "path": "mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
+   "size": 1350435,
+   "sha512": "c9663ba6deeb2c120fda067e82df100fe06be327801fc403cdfff0972301ebbb81e9f5a79321aa4047077e70bfb48402310e8931583890ae9c9b1251544dd3f5"
   },
   {
-   "path": "mods/sophisticatedcore-1.20.1-1.5.43.2516.jar",
-   "url": "https://mediafilez.forgecdn.net/files/10093/922/sophisticatedcore-1.20.1-1.5.43.2516.jar",
-   "size": 1810420,
-   "sha512": "0a91d5ddc672bf20fe58e4fcb460243c5d989b6bf4ff2d28e52adecbfb1d587aebb022814efaf3f26db3a1865052b1fa534b2a51a5c30813464cf28f342a74c5"
+   "path": "mods/sophisticatedcore-1.20.1-1.5.44.2519.jar",
+   "url": "https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar",
+   "size": 1810715,
+   "sha512": "67ca511412907560c03f4b967aacc2eee26aa9b4572b1c8641c8cabaaf096dc2a45b6ae672026d2fe94f47da2d10f09c1c27c4f7faf758a16200269535364d91"
   },
   {
    "path": "mods/thedigimod-BETA-1.20.1-1.8.3.jar",

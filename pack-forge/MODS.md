@@ -1,4 +1,4 @@
-# SAI REALM: the 88 mods of pack 7e175e24e2c4e9e9
+# SAI REALM: the 88 mods of pack 3b85db38b1865cf7
 
 Minecraft 1.20.1 + Forge 47.4.28 · 88 mods · about 269 MB
 
@@ -77,8 +77,8 @@ Minecraft 1.20.1 + Forge 47.4.28 · 88 mods · about 269 MB
 | 63 | [SimpleBackups-1.20.1-3.1.24.jar](<https://cdn.modrinth.com/data/fzSKSXVK/versions/27zw3anx/SimpleBackups-1.20.1-3.1.24.jar>) | 50 KB | Modrinth |
 | 64 | [SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar](<https://mediafilez.forgecdn.net/files/5401/804/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar>) | 242 KB | CurseForge |
 | 65 | [SmartBrainLib-forge-1.20.1-1.15.jar](<https://mediafilez.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar>) | 354 KB | CurseForge |
-| 66 | [sophisticatedbackpacks-1.20.1-3.26.23.2270.jar](<https://mediafilez.forgecdn.net/files/10094/319/sophisticatedbackpacks-1.20.1-3.26.23.2270.jar>) | 1.3 MB | CurseForge |
-| 67 | [sophisticatedcore-1.20.1-1.5.43.2516.jar](<https://mediafilez.forgecdn.net/files/10093/922/sophisticatedcore-1.20.1-1.5.43.2516.jar>) | 1.7 MB | CurseForge |
+| 66 | [sophisticatedbackpacks-1.20.1-3.26.24.2275.jar](<https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar>) | 1.3 MB | CurseForge |
+| 67 | [sophisticatedcore-1.20.1-1.5.44.2519.jar](<https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar>) | 1.7 MB | CurseForge |
 | 68 | [StorageDrawers-forge-1.20.1-12.15.1.jar](<https://mediafilez.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar>) | 1.1 MB | CurseForge |
 | 69 | [TerraBlender-forge-1.20.1-3.0.1.10.jar](<https://mediafilez.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar>) | 106 KB | CurseForge |
 | 70 | [thedigimod-BETA-1.20.1-1.8.3.jar](<https://cdn.modrinth.com/data/YEZBvWbe/versions/k6GTIQAs/thedigimod-BETA-1.20.1-1.8.3.jar>) | 3.1 MB | Modrinth |
