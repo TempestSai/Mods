@@ -8,3 +8,8 @@ key_iris.keybind.reload:key.keyboard.unknown:NONE
 # Structurize's own keypad + and - (preview up/down); the build tool window has a mirror button too. Its arrow keys
 # stay: Shoulder Surfing's camera keys on the arrows only act in its over-the-shoulder view (InputHandler 5.3.1).
 key_key.structurize.mirror:key.keyboard.keypad.multiply:NONE
+# Adorable Hamster Pets' "Throw Hamster" defaults to G (no conflict context: active everywhere), already Curios' slots,
+# JourneyMap's entity names, Ars Nouveau's head slot and voice chat groups: Y, a key nothing else uses. Its four
+# genetics keys on the arrows stay: they act only while the Hamster Guide Book is held, and the server applies them for
+# operators only (ModPackets: hasPermissions(2)).
+key_key.adorablehamsterpets.throw_hamster:key.keyboard.y:NONE
