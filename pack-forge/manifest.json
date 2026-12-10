@@ -1,27 +1,27 @@
 {
  "format": 1,
  "name": "SAI REALM",
- "version": "d4c19f117e6a1010",
+ "version": "fbdb00a47caa9a48",
  "minecraft": "1.20.1",
  "loader": "forge",
  "loader_version": "47.4.28",
  "files": [
   {
    "path": "config/defaultoptions/keybindings.txt",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/defaultoptions/keybindings.txt",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/20e06392f8f64b90eb67690079deb0875a0f5b49/pack-forge/files/config/defaultoptions/keybindings.txt",
    "size": 977,
    "sha512": "1e7e95386740bb1249d0c14f34b84b59d3ccf1eb520e4d5fa9bf536b2bb57531f28061019d05e46171e9c5ef7b0aefcfe46c20dbe4d777f5623245db5c4d4daa"
   },
   {
    "path": "config/oculus.properties",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/oculus.properties",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/20e06392f8f64b90eb67690079deb0875a0f5b49/pack-forge/files/config/oculus.properties",
    "size": 240,
    "sha512": "8fcbdeeae069f5fac83e76c1e48c28972fbe1a3fcdb14d1368b129e5ed3c42a03e8b6250bbdbb15fbf35a8e3f7ec9666cfaabcd02f2d151494722cb02aab7ff0",
    "policy": "seed"
   },
   {
    "path": "config/simplebackups-common.toml",
-   "url": "https://raw.githubusercontent.com/TempestSai/Mods/faa79d73524a79bb2e5567418bac89e51635b810/pack-forge/files/config/simplebackups-common.toml",
+   "url": "https://raw.githubusercontent.com/TempestSai/Mods/20e06392f8f64b90eb67690079deb0875a0f5b49/pack-forge/files/config/simplebackups-common.toml",
    "size": 3857,
    "sha512": "a52fe7b99068bba964066bd9270ab31543ca702637501480b1b99946250d38017662b375206c2cb6cf83aa66ca9a6a21c5fe19800c9a197a976deab7e53463b7",
    "policy": "seed"
@@ -103,6 +103,12 @@
    "url": "https://cdn.modrinth.com/data/Cg6Uc79H/versions/WWRIIbP8/Mantle-1.20.1-1.11.128.jar",
    "size": 1668148,
    "sha512": "cf28e764f786b4ae5ad579e069848a5ef465f27d6bab013ea81cb663b18f2d8b6f7f80e5c663c3631b5513b81a4ad24e390aec8cb52eb89dfb2630f6259b0a6d"
+  },
+  {
+   "path": "mods/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/7JVXOe3K/MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+   "size": 76237,
+   "sha512": "a3bb0272c0a1a3be9250dfee030bb8f86217fa6a32bd534be8c940fdd8c466c800c2df85874877983ced36ecfc28c8ced6c0d42107c1ab621385b4be9a7c65eb"
   },
   {
    "path": "mods/Nullscape_1.20.x_v1.2.8.jar",
@@ -273,6 +279,12 @@
    "sha512": "b50280057926d750f9ffbf6a8df36deb37529356895f6bf59f25d272ecf69afccec65ec1a5c3a8bfad24f9475c15b93c5ec4666447b1fce26a90c41445bbfb04"
   },
   {
+   "path": "mods/animalhatmod-1.2.0-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/gL68b8ME/versions/V20RpUvX/animalhatmod-1.2.0-forge-1.20.1.jar",
+   "size": 504061,
+   "sha512": "0ae1083a58c2467f4087ffffdd31da98ace161185fded5f80808a36fde908e0db37862cf07e2d5a6a5f5b75741a6d9915fe1d3da296b63f6942349693d3f6366"
+  },
+  {
    "path": "mods/architectury-9.2.14-forge.jar",
    "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/1MKTLiiG/architectury-9.2.14-forge.jar",
    "size": 580602,
@@ -373,6 +385,12 @@
    "url": "https://mediafilez.forgecdn.net/files/7018/272/corpse-forge-1.20.1-1.0.23.jar",
    "size": 245644,
    "sha512": "68d746c6bca9042989109558623df2b51496ab39ce4b80a5da863a9144844e7276ddb22cb75af91d4f6a730fa6c3dc7c8cd549544fb6eb847356ed3a5dbcd524"
+  },
+  {
+   "path": "mods/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "url": "https://mediafilez.forgecdn.net/files/4600/191/cosmeticarmorreworked-1.20.1-v1a.jar",
+   "size": 88752,
+   "sha512": "85bd5946cbbed8fa4cf2d98b3001ea578a2c312a5844553b01c78365de50f31961cb1f21be187fccec36bdb4947cea3b0b131836df0ee0cbdb0a5ac30d4155f6"
   },
   {
    "path": "mods/cristellib-1.1.6-forge.jar",
@@ -573,6 +591,12 @@
    "sha512": "2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3"
   },
   {
+   "path": "mods/selfexpression-2.22a-forge-1.20.1.jar",
+   "url": "https://cdn.modrinth.com/data/yv3OK08E/versions/t1IdM5fJ/selfexpression-2.22a-forge-1.20.1.jar",
+   "size": 6987776,
+   "sha512": "6b0be45183919136ff6993754218441b4b01fca8730be10fa6b9387cf904638d1a919da37502465230217649ece4d414d419ffa513a71838f3c3ba53b95781ef"
+  },
+  {
    "path": "mods/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
    "url": "https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar",
    "size": 1350435,
@@ -583,6 +607,12 @@
    "url": "https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar",
    "size": 1810715,
    "sha512": "67ca511412907560c03f4b967aacc2eee26aa9b4572b1c8641c8cabaaf096dc2a45b6ae672026d2fe94f47da2d10f09c1c27c4f7faf758a16200269535364d91"
+  },
+  {
+   "path": "mods/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar",
+   "url": "https://mediafilez.forgecdn.net/files/9651/728/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar",
+   "size": 144454,
+   "sha512": "3c0133c7bf1fa2809487e4561b4a9f548f073c048610fe7e28808394c0424e1a5f8b28e44b5e69491dc9146816d84ba4b2171ffb3b322e0e0f952532f38e734b"
   },
   {
    "path": "mods/structurize-1.20.1-1.0.826.jar",
