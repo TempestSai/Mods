@@ -2,7 +2,7 @@
 
 Minecraft **1.20.1** + **Forge** modpack for the SAI REALM server: **The Digimod**, with Digimon to find, tame, raise,
 evolve and ride, together with the group's favourite mods: Alex's Mobs, Mowzie's Mobs, Twilight Forest, Ars Nouveau,
-Occultism, Farmer's Delight, furniture, backpacks, waystones and more (128 mods).
+Occultism, Farmer's Delight, furniture, backpacks, waystones and more (129 mods).
 
 ## Easiest: one-click setup (Windows)
 
@@ -33,7 +33,7 @@ your old SAI REALM files are kept in a backup folder, nothing is deleted.
    macOS: move the files out of the folder the zip opens into, and for its **config** folder move the files inside
    it, not the folder (Finder's "Replace" for a folder deletes what was in it).
 3. Windows: double-click **Install SAI REALM mods.bat**. macOS / Linux: open Terminal, type `bash` and a space, drag
-   **install-mods.sh** from the game folder into the window, press Enter. It downloads the 128 mods (about
+   **install-mods.sh** from the game folder into the window, press Enter. It downloads the 129 mods (about
    436 MB) from their official pages and checks every file. Run it again to update: it always brings the mods
    up to the newest pack.
 4. Start the game → **Multiplayer** → **Add Server**: enter the server address your group shares with you →
@@ -60,7 +60,7 @@ Prism → **Add Instance** → **Import** → choose the zip → **OK** → **La
 
 مود باك ماينكرافت **1.20.1** + **Forge** لسيرفر SAI REALM: **The Digimod** (ديجيمون تلقاها وتروّضها وتربّيها
 وتطوّرها وتركبها) مع مودات المجموعة المفضّلة: Alex's Mobs و Mowzie's Mobs و Twilight Forest و Ars Nouveau
-و Occultism و Farmer's Delight والأثاث والشنط والـ Waystones وغيرها (128 مود).
+و Occultism و Farmer's Delight والأثاث والشنط والـ Waystones وغيرها (129 مود).
 
 ## الأسهل: برنامج التثبيت (ويندوز)
 
@@ -91,7 +91,7 @@ Prism → **Add Instance** → **Import** → choose the zip → **OK** → **La
    في الماك: انقل الملفات من المجلد اللي يطلع لما تفتح الملف، ومن مجلد **config** انقل الملفات اللي داخله مو المجلد
    نفسه ("Replace" في Finder لمجلد كامل يحذف اللي كان فيه).
 3. ويندوز: اضغط مرتين على **Install SAI REALM mods.bat**. ماك / لينكس: افتح Terminal، اكتب `bash` ومسافة، واسحب
-   **install-mods.sh** من مجلد اللعبة إلى النافذة، واضغط Enter. يحمّل الـ 128 مود (حوالي 436 ميجا) من صفحاتها
+   **install-mods.sh** من مجلد اللعبة إلى النافذة، واضغط Enter. يحمّل الـ 129 مود (حوالي 436 ميجا) من صفحاتها
    الرسمية ويفحص كل ملف. شغّله مرة ثانية للتحديث: يجيب دائماً مودات أحدث نسخة من المود باك.
 4. شغّل اللعبة ثم **Multiplayer** ثم **Add Server**: اكتب عنوان السيرفر اللي تعطيك إياه المجموعة، ثم **Done**
    ثم **Join Server**.
