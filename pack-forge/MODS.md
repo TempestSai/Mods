@@ -1,6 +1,6 @@
-# SAI REALM: the 128 mods of pack 9d20154733d84ee2
+# SAI REALM: the 129 mods of pack b68e7694c03b6e54
 
-Minecraft 1.20.1 + Forge 47.4.28 · 128 mods · about 436 MB
+Minecraft 1.20.1 + Forge 47.4.28 · 129 mods · about 436 MB
 
 **Easiest:** the script in the manual zip ("Install SAI REALM mods.bat", or `bash install-mods.sh`) downloads all of these and checks every file; see the [README](../README.md). This page is for doing it by hand.
 
@@ -108,35 +108,36 @@ Minecraft 1.20.1 + Forge 47.4.28 · 128 mods · about 436 MB
 | 94 | [refurbished\_furniture-forge-1.20.1-1.0.20.jar](<https://mediafilez.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar>) | 6.4 MB | CurseForge |
 | 95 | [resourcefulconfig-forge-1.20.1-2.1.3.jar](<https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar>) | 134 KB | Modrinth |
 | 96 | [Ribbits-1.20.1-Forge-3.0.5.jar](<https://cdn.modrinth.com/data/8YcE8y4T/versions/RCsQFeua/Ribbits-1.20.1-Forge-3.0.5.jar>) | 2.1 MB | Modrinth |
-| 97 | [selfexpression-2.22a-forge-1.20.1.jar](<https://cdn.modrinth.com/data/yv3OK08E/versions/t1IdM5fJ/selfexpression-2.22a-forge-1.20.1.jar>) | 6.7 MB | Modrinth |
-| 98 | [SereneShrubbery-Forge-1.20.1-v2.4.0.jar](<https://cdn.modrinth.com/data/8nNCA6Vy/versions/uSoQRXDa/SereneShrubbery-Forge-1.20.1-v2.4.0.jar>) | 843 KB | Modrinth |
-| 99 | [ShoulderSurfing-Forge-1.20.1-5.3.1.jar](<https://cdn.modrinth.com/data/kepjj2sy/versions/NyjIxasR/ShoulderSurfing-Forge-1.20.1-5.3.1.jar>) | 427 KB | Modrinth |
-| 100 | [SimpleBackups-1.20.1-3.1.24.jar](<https://cdn.modrinth.com/data/fzSKSXVK/versions/27zw3anx/SimpleBackups-1.20.1-3.1.24.jar>) | 50 KB | Modrinth |
-| 101 | [SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar](<https://mediafilez.forgecdn.net/files/5401/804/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar>) | 242 KB | CurseForge |
-| 102 | [SmartBrainLib-forge-1.20.1-1.15.jar](<https://mediafilez.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar>) | 354 KB | CurseForge |
-| 103 | [sophisticatedbackpacks-1.20.1-3.26.24.2275.jar](<https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar>) | 1.3 MB | CurseForge |
-| 104 | [sophisticatedcore-1.20.1-1.5.44.2519.jar](<https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar>) | 1.7 MB | CurseForge |
-| 105 | [sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar](<https://mediafilez.forgecdn.net/files/9651/728/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar>) | 142 KB | CurseForge |
-| 106 | [StorageDrawers-forge-1.20.1-12.15.1.jar](<https://mediafilez.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar>) | 1.1 MB | CurseForge |
-| 107 | [structurize-1.20.1-1.0.826.jar](<https://mediafilez.forgecdn.net/files/9680/13/structurize-1.20.1-1.0.826.jar>) | 1.1 MB | CurseForge |
-| 108 | [TerraBlender-forge-1.20.1-3.0.1.10.jar](<https://mediafilez.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar>) | 106 KB | CurseForge |
-| 109 | [thedigimod-BETA-1.20.1-1.8.3.jar](<https://cdn.modrinth.com/data/YEZBvWbe/versions/k6GTIQAs/thedigimod-BETA-1.20.1-1.8.3.jar>) | 3.1 MB | Modrinth |
-| 110 | [tidal-towns-2.0.jar](<https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar>) | 573 KB | Modrinth |
-| 111 | [Towns-and-Towers-1.12-Fabric+Forge.jar](<https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar>) | 2.7 MB | Modrinth |
-| 112 | [twilightforest-1.20.1-4.3.2508-universal.jar](<https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar>) | 22.3 MB | CurseForge |
-| 113 | [upgrade\_aquatic-1.20.1-6.0.3.jar](<https://cdn.modrinth.com/data/gTuTFFyz/versions/nWAYgQaF/upgrade_aquatic-1.20.1-6.0.3.jar>) | 4.8 MB | Modrinth |
-| 114 | [voicechat-forge-1.20.1-2.6.22.jar](<https://mediafilez.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar>) | 4.7 MB | CurseForge |
-| 115 | [waystones-forge-1.20.1-14.1.21.jar](<https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar>) | 525 KB | Modrinth |
-| 116 | [yet\_another\_config\_lib\_v3-3.6.6+1.20.1-forge.jar](<https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar>) | 1.1 MB | Modrinth |
-| 117 | [YungsApi-1.20-Forge-4.0.6.jar](<https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar>) | 362 KB | Modrinth |
-| 118 | [YungsBetterCaves-1.20.1-Forge-2.0.7.jar](<https://cdn.modrinth.com/data/Dfu00ggU/versions/BO1vVvun/YungsBetterCaves-1.20.1-Forge-2.0.7.jar>) | 399 KB | Modrinth |
-| 119 | [YungsBetterDesertTemples-1.20-Forge-3.0.3.jar](<https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar>) | 897 KB | Modrinth |
-| 120 | [YungsBetterDungeons-1.20-Forge-4.0.4.jar](<https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar>) | 774 KB | Modrinth |
-| 121 | [YungsBetterJungleTemples-1.20-Forge-2.0.5.jar](<https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar>) | 788 KB | Modrinth |
-| 122 | [YungsBetterMineshafts-1.20-Forge-4.0.4.jar](<https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar>) | 482 KB | Modrinth |
-| 123 | [YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar](<https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar>) | 605 KB | Modrinth |
-| 124 | [YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar](<https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar>) | 1010 KB | Modrinth |
-| 125 | [YungsBetterStrongholds-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar>) | 463 KB | Modrinth |
-| 126 | [YungsBetterWitchHuts-1.20-Forge-3.0.3.jar](<https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar>) | 175 KB | Modrinth |
-| 127 | [YungsBridges-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/Ht4BfYp6/versions/KgO1gfM2/YungsBridges-1.20-Forge-4.0.3.jar>) | 134 KB | Modrinth |
-| 128 | [YungsExtras-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/ZYgyPyfq/versions/h4m8J7w8/YungsExtras-1.20-Forge-4.0.3.jar>) | 196 KB | Modrinth |
+| 97 | [sairealm-map-1.0.0.jar](<https://raw.githubusercontent.com/TempestSai/Mods/d29c29ca186e898188e594c6fe3191ae22b299e3/pack-forge/files/mods/sairealm-map-1.0.0.jar>) | 4 KB | raw.githubusercontent.com |
+| 98 | [selfexpression-2.22a-forge-1.20.1.jar](<https://cdn.modrinth.com/data/yv3OK08E/versions/t1IdM5fJ/selfexpression-2.22a-forge-1.20.1.jar>) | 6.7 MB | Modrinth |
+| 99 | [SereneShrubbery-Forge-1.20.1-v2.4.0.jar](<https://cdn.modrinth.com/data/8nNCA6Vy/versions/uSoQRXDa/SereneShrubbery-Forge-1.20.1-v2.4.0.jar>) | 843 KB | Modrinth |
+| 100 | [ShoulderSurfing-Forge-1.20.1-5.3.1.jar](<https://cdn.modrinth.com/data/kepjj2sy/versions/NyjIxasR/ShoulderSurfing-Forge-1.20.1-5.3.1.jar>) | 427 KB | Modrinth |
+| 101 | [SimpleBackups-1.20.1-3.1.24.jar](<https://cdn.modrinth.com/data/fzSKSXVK/versions/27zw3anx/SimpleBackups-1.20.1-3.1.24.jar>) | 50 KB | Modrinth |
+| 102 | [SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar](<https://mediafilez.forgecdn.net/files/5401/804/SkyVillages-1.0.4-1.19.2-1.20.1-forge-release.jar>) | 242 KB | CurseForge |
+| 103 | [SmartBrainLib-forge-1.20.1-1.15.jar](<https://mediafilez.forgecdn.net/files/5654/964/SmartBrainLib-forge-1.20.1-1.15.jar>) | 354 KB | CurseForge |
+| 104 | [sophisticatedbackpacks-1.20.1-3.26.24.2275.jar](<https://mediafilez.forgecdn.net/files/10109/971/sophisticatedbackpacks-1.20.1-3.26.24.2275.jar>) | 1.3 MB | CurseForge |
+| 105 | [sophisticatedcore-1.20.1-1.5.44.2519.jar](<https://mediafilez.forgecdn.net/files/10109/429/sophisticatedcore-1.20.1-1.5.44.2519.jar>) | 1.7 MB | CurseForge |
+| 106 | [sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar](<https://mediafilez.forgecdn.net/files/9651/728/sophisticatedinventoryinteractions-1.20.1-0.1.16.238.jar>) | 142 KB | CurseForge |
+| 107 | [StorageDrawers-forge-1.20.1-12.15.1.jar](<https://mediafilez.forgecdn.net/files/8997/897/StorageDrawers-forge-1.20.1-12.15.1.jar>) | 1.1 MB | CurseForge |
+| 108 | [structurize-1.20.1-1.0.826.jar](<https://mediafilez.forgecdn.net/files/9680/13/structurize-1.20.1-1.0.826.jar>) | 1.1 MB | CurseForge |
+| 109 | [TerraBlender-forge-1.20.1-3.0.1.10.jar](<https://mediafilez.forgecdn.net/files/6290/448/TerraBlender-forge-1.20.1-3.0.1.10.jar>) | 106 KB | CurseForge |
+| 110 | [thedigimod-BETA-1.20.1-1.8.3.jar](<https://cdn.modrinth.com/data/YEZBvWbe/versions/k6GTIQAs/thedigimod-BETA-1.20.1-1.8.3.jar>) | 3.1 MB | Modrinth |
+| 111 | [tidal-towns-2.0.jar](<https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar>) | 573 KB | Modrinth |
+| 112 | [Towns-and-Towers-1.12-Fabric+Forge.jar](<https://cdn.modrinth.com/data/DjLobEOy/versions/7ZwnSrVW/Towns-and-Towers-1.12-Fabric%2BForge.jar>) | 2.7 MB | Modrinth |
+| 113 | [twilightforest-1.20.1-4.3.2508-universal.jar](<https://mediafilez.forgecdn.net/files/5468/648/twilightforest-1.20.1-4.3.2508-universal.jar>) | 22.3 MB | CurseForge |
+| 114 | [upgrade\_aquatic-1.20.1-6.0.3.jar](<https://cdn.modrinth.com/data/gTuTFFyz/versions/nWAYgQaF/upgrade_aquatic-1.20.1-6.0.3.jar>) | 4.8 MB | Modrinth |
+| 115 | [voicechat-forge-1.20.1-2.6.22.jar](<https://mediafilez.forgecdn.net/files/8601/186/voicechat-forge-1.20.1-2.6.22.jar>) | 4.7 MB | CurseForge |
+| 116 | [waystones-forge-1.20.1-14.1.21.jar](<https://cdn.modrinth.com/data/LOpKHB2A/versions/Y0IgdaoP/waystones-forge-1.20.1-14.1.21.jar>) | 525 KB | Modrinth |
+| 117 | [yet\_another\_config\_lib\_v3-3.6.6+1.20.1-forge.jar](<https://cdn.modrinth.com/data/1eAoo2KR/versions/sCWgXDYQ/yet_another_config_lib_v3-3.6.6%2B1.20.1-forge.jar>) | 1.1 MB | Modrinth |
+| 118 | [YungsApi-1.20-Forge-4.0.6.jar](<https://cdn.modrinth.com/data/Ua7DFN59/versions/PJOYAmAs/YungsApi-1.20-Forge-4.0.6.jar>) | 362 KB | Modrinth |
+| 119 | [YungsBetterCaves-1.20.1-Forge-2.0.7.jar](<https://cdn.modrinth.com/data/Dfu00ggU/versions/BO1vVvun/YungsBetterCaves-1.20.1-Forge-2.0.7.jar>) | 399 KB | Modrinth |
+| 120 | [YungsBetterDesertTemples-1.20-Forge-3.0.3.jar](<https://cdn.modrinth.com/data/XNlO7sBv/versions/lRK2ZA9U/YungsBetterDesertTemples-1.20-Forge-3.0.3.jar>) | 897 KB | Modrinth |
+| 121 | [YungsBetterDungeons-1.20-Forge-4.0.4.jar](<https://cdn.modrinth.com/data/o1C1Dkj5/versions/kPiQ6v4q/YungsBetterDungeons-1.20-Forge-4.0.4.jar>) | 774 KB | Modrinth |
+| 122 | [YungsBetterJungleTemples-1.20-Forge-2.0.5.jar](<https://cdn.modrinth.com/data/z9Ve58Ih/versions/CXQc6EnZ/YungsBetterJungleTemples-1.20-Forge-2.0.5.jar>) | 788 KB | Modrinth |
+| 123 | [YungsBetterMineshafts-1.20-Forge-4.0.4.jar](<https://cdn.modrinth.com/data/HjmxVlSr/versions/kVO57zxB/YungsBetterMineshafts-1.20-Forge-4.0.4.jar>) | 482 KB | Modrinth |
+| 124 | [YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar](<https://cdn.modrinth.com/data/Z2mXHnxP/versions/2nUEz0zq/YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar>) | 605 KB | Modrinth |
+| 125 | [YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar](<https://cdn.modrinth.com/data/3dT9sgt4/versions/SN4iZ7wf/YungsBetterOceanMonuments-1.20-Forge-3.0.4.jar>) | 1010 KB | Modrinth |
+| 126 | [YungsBetterStrongholds-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/kidLKymU/versions/rwiShgsc/YungsBetterStrongholds-1.20-Forge-4.0.3.jar>) | 463 KB | Modrinth |
+| 127 | [YungsBetterWitchHuts-1.20-Forge-3.0.3.jar](<https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar>) | 175 KB | Modrinth |
+| 128 | [YungsBridges-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/Ht4BfYp6/versions/KgO1gfM2/YungsBridges-1.20-Forge-4.0.3.jar>) | 134 KB | Modrinth |
+| 129 | [YungsExtras-1.20-Forge-4.0.3.jar](<https://cdn.modrinth.com/data/ZYgyPyfq/versions/h4m8J7w8/YungsExtras-1.20-Forge-4.0.3.jar>) | 196 KB | Modrinth |

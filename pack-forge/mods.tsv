@@ -1,5 +1,5 @@
 # SAI REALM mods: path<TAB>size<TAB>sha512<TAB>url, one per line (read by install-mods.sh and sai-realm-mods.ps1)
-# pack	9d20154733d84ee2
+# pack	b68e7694c03b6e54
 # game	forge	1.20.1
 mods/[forge]ctov-3.4.14.jar	6772753	66c5846c0065afb1bad3001bccaa32f58cb8e608c3914d6611a20e30fd145dd0487a6255ee410b72cfee6f28f06c19dda4216459b230ded693c2772b2576b28e	https://cdn.modrinth.com/data/fgmhI8kH/versions/o7mg6MeV/%5Bforge%5Dctov-3.4.14.jar
 mods/adorablehamsterpets-3.7.0-1.20.1+forge.jar	20241023	e2c35911dd379ae40f84da9d9df650e706651d56ff0e38837678ea351d2824284356609daaf65f40840afa5eb7a0341c47bbbd85129fcb96970d6013ddb4870e	https://cdn.modrinth.com/data/LmrhZdK2/versions/4OjOhm78/adorablehamsterpets-3.7.0-1.20.1%2Bforge.jar
@@ -97,6 +97,7 @@ mods/PuzzlesLib-v8.1.36-1.20.1-Forge.jar	1790007	232c7c052c32d07bbb9daa02e16eab3
 mods/refurbished_furniture-forge-1.20.1-1.0.20.jar	6689588	40fd537c4d6a85140d1132af6f36bb3b857ee34e41d6688a6ba3809ab3a63a7e4aece9e59d7fc3603b0a3130deb9af0593bca3683f888dd64eb4fa3ba492c8ad	https://mediafilez.forgecdn.net/files/7110/922/refurbished_furniture-forge-1.20.1-1.0.20.jar
 mods/resourcefulconfig-forge-1.20.1-2.1.3.jar	136923	2e05fe27529d00d7808a83dbe0c475a0fb96a20ebfd5c9767f4cc8dcd9a865e20a18de41fb9ed710e5cd2e0211c30303b43c1f22702af1d50ee7212ad83a54d3	https://cdn.modrinth.com/data/M1953qlQ/versions/DERs8u7v/resourcefulconfig-forge-1.20.1-2.1.3.jar
 mods/Ribbits-1.20.1-Forge-3.0.5.jar	2223589	d82ffa954886abd2971672ff530e3778319a8a1e6630ca55fc9a58a1e7a8f294fbd5c9fd7752123980468bda7e28363a4c724e5d8da89d237e3c2d5ae4cbe189	https://cdn.modrinth.com/data/8YcE8y4T/versions/RCsQFeua/Ribbits-1.20.1-Forge-3.0.5.jar
+mods/sairealm-map-1.0.0.jar	3521	147ff8e35645c86ec80563caf8e881c854b8b3f553e1d09783fc66024adbe72cd19fe4b609610d4d75a21e898c1dd08ceb51bd922815ed504055a80b862333b0	https://raw.githubusercontent.com/TempestSai/Mods/d29c29ca186e898188e594c6fe3191ae22b299e3/pack-forge/files/mods/sairealm-map-1.0.0.jar
 mods/selfexpression-2.22a-forge-1.20.1.jar	6987776	6b0be45183919136ff6993754218441b4b01fca8730be10fa6b9387cf904638d1a919da37502465230217649ece4d414d419ffa513a71838f3c3ba53b95781ef	https://cdn.modrinth.com/data/yv3OK08E/versions/t1IdM5fJ/selfexpression-2.22a-forge-1.20.1.jar
 mods/SereneShrubbery-Forge-1.20.1-v2.4.0.jar	863004	a06049079ec3b803d430a3034299a042c474f6bc52bb939f168d8c46591833e0b5582339b4187ca1d2398ec2ab07a654698449860ce235f151efa1bebc27e4da	https://cdn.modrinth.com/data/8nNCA6Vy/versions/uSoQRXDa/SereneShrubbery-Forge-1.20.1-v2.4.0.jar
 mods/ShoulderSurfing-Forge-1.20.1-5.3.1.jar	436450	93b28a35301855dfad8c423232d9626d2ed368d5b45a7f27eac65c249fc906590a0ab5750895891f1736226b1327d3cb3a90ffa07a5a18ebc67d41894ce4e841	https://cdn.modrinth.com/data/kepjj2sy/versions/NyjIxasR/ShoulderSurfing-Forge-1.20.1-5.3.1.jar
@@ -129,4 +130,4 @@ mods/YungsBetterStrongholds-1.20-Forge-4.0.3.jar	473564	7fbb51f761ca1a514ce95e99
 mods/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar	179190	c17d5b07ecf44aa4539bd7af37882a63ab73ec10dd2c9675ed715e7c1f0ee73ee9d9c32bfddfb67f8f3c6f8b753cb965119e31e64926ea6d50ef33f881fc61f1	https://cdn.modrinth.com/data/t5FRdP87/versions/mwlYB7rq/YungsBetterWitchHuts-1.20-Forge-3.0.3.jar
 mods/YungsBridges-1.20-Forge-4.0.3.jar	136236	2705fbaeb62115c5604719d68756f723a974ea9a62a4194771ebbea877ee715de72cefe3b01ec0d318d4d6fe2e9de87e6a7122ef21ee54d48153e84cb7bae0c6	https://cdn.modrinth.com/data/Ht4BfYp6/versions/KgO1gfM2/YungsBridges-1.20-Forge-4.0.3.jar
 mods/YungsExtras-1.20-Forge-4.0.3.jar	200341	2c70e8e2c8e6161139bd19d302e225f7c12dc44f9cbdd63f4a548645fe923eb16de930abe2d2f8a89bee99f31d77798b7352bbd33f3642560cad18d86d372d4f	https://cdn.modrinth.com/data/ZYgyPyfq/versions/h4m8J7w8/YungsExtras-1.20-Forge-4.0.3.jar
-# end	128
+# end	129
